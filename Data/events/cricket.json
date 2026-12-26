@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 5:32:22 pm",
+  "last_updated": "26/12/2026, 7:40:56 pm",
   "events": [
     {
       "id": 3224,
@@ -53,69 +53,6 @@
           "title": "TAPMAD - AQ",
           "type": "m3u8",
           "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3318,
-      "title": "Perth Scorchers vs Melbourne Stars",
-      "slug": "Perth-Scorchers-vs-Melbourne-Stars",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Perth Scorchers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamB": "Melbourne Stars",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-        "startTimeIST": "2026-12-26 15:45:00 IST",
-        "endTimeIST": "2026-12-26 19:45:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
-          "api": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd",
-          "api": "c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305"
-        },
-        {
-          "id": 3,
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 4,
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "EUROSPORT HD",
-          "type": "m3u8",
-          "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "api": ""
-        },
-        {
-          "id": 6,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
           "api": ""
         }
       ]
