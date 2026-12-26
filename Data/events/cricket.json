@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 9:16:36 pm",
+  "last_updated": "26/12/2026, 9:17:12 pm",
   "events": [
     {
       "id": 3320,
@@ -54,7 +54,29 @@
         "startTimeIST": "2026-12-26 21:30:59 IST",
         "endTimeIST": "2026-12-27 01:30:05 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
+          "api": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
+          "api": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630"
+        },
+        {
+          "id": 3,
+          "title": "HOTSTAR - IN",
+          "type": "mpd",
+          "link": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3116,
