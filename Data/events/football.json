@@ -1,12 +1,12 @@
 {
-  "last_updated": "26/12/2026, 5:53:29 pm",
+  "last_updated": "26/12/2026, 6:03:15 pm",
   "events": [
     {
       "id": 3291,
       "title": "Aston Villa vs Leeds United",
       "slug": "Aston-Villa-vs-Leeds-United",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -34,7 +34,7 @@
       "title": "Bolton Wanderers vs Burnley",
       "slug": "Bolton-Wanderers-vs-Burnley",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -62,7 +62,7 @@
       "title": "Sheffield United vs Middlesbrough",
       "slug": "Sheffield-United-vs-Middlesbrough",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
