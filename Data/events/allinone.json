@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 8:31:12 pm",
+  "last_updated": "26/12/2026, 8:41:28 pm",
   "events": [
     {
       "id": 3224,
@@ -81,6 +81,13 @@
           "title": "T SPORTS HD",
           "type": "m3u8",
           "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "T SPORTS - LQ",
+          "type": "m3u8",
+          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
           "api": ""
         }
       ]
