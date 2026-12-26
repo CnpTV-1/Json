@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 5:01:02 am",
+  "last_updated": "26/12/2026, 5:30:56 am",
   "events": [
     {
       "id": 3116,
@@ -76,7 +76,7 @@
       "title": "Friday Night SmackDown",
       "slug": "smackdown",
       "cat": "Boxing",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "WWE",
         "category": "Boxing",
