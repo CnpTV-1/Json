@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 10:33:50 pm",
+  "last_updated": "26/12/2026, 10:54:14 pm",
   "events": [
     {
       "id": 3290,
@@ -71,13 +71,20 @@
       "streams": [
         {
           "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+          "api": "73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b"
+        },
+        {
+          "id": 2,
           "title": "SKY SPORT PL - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
           "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f"
         },
         {
-          "id": 2,
+          "id": 3,
           "title": "SKY SPORTS EPL",
           "type": "m3u8",
           "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
