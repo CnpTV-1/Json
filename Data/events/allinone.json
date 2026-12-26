@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 8:19:37 pm",
+  "last_updated": "26/12/2026, 8:20:59 pm",
   "events": [
     {
       "id": 3224,
@@ -243,7 +243,15 @@
         "startTimeIST": "2026-12-26 20:30:00 IST",
         "endTimeIST": "2026-12-26 22:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59wbkak6fy/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd",
+          "api": "73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2"
+        }
+      ]
     },
     {
       "id": 3300,
@@ -371,7 +379,15 @@
         "startTimeIST": "2026-12-26 20:30:00 IST",
         "endTimeIST": "2026-12-26 22:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "api": "3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25"
+        }
+      ]
     },
     {
       "id": 3306,
