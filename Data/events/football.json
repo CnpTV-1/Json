@@ -1,12 +1,12 @@
 {
-  "last_updated": "27/12/2026, 1:20:25 am",
+  "last_updated": "27/12/2026, 1:30:45 am",
   "events": [
     {
       "id": 3309,
       "title": "Newcastle United vs Manchester City",
       "slug": "Newcastle-United-vs-Manchester-City",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
