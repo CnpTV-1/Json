@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 11:00:14 pm",
+  "last_updated": "26/12/2026, 11:10:36 pm",
   "events": [
     {
       "id": 3290,
@@ -88,6 +88,13 @@
           "title": "SKY SPORTS EPL",
           "type": "m3u8",
           "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://chatgpt.hereisman.net/playlist/63427/load-playlist-multi?&.m3u8",
           "api": ""
         }
       ]
