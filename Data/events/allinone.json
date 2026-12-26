@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 12:45:20 pm",
+  "last_updated": "26/12/2026, 12:47:43 pm",
   "events": [
     {
       "id": 3116,
@@ -869,6 +869,26 @@
           "api": ""
         }
       ]
+    },
+    {
+      "id": 3321,
+      "title": "Friday Night SmackDown",
+      "slug": "smackdown",
+      "cat": "Boxing",
+      "status": "upcoming",
+      "event": {
+        "name": "WWE",
+        "category": "Boxing",
+        "type": "Friday Night SmackDown",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "teamA": "SmackDown",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "teamB": "SmackDown",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "startTimeIST": "2027-01-02 05:30:14 IST",
+        "endTimeIST": "2027-01-02 08:30:19 IST"
+      },
+      "streams": []
     },
     {
       "id": 3128,
