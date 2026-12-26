@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 8:03:10 pm",
+  "last_updated": "26/12/2026, 8:33:39 pm",
   "announcement": "Service Update Guys - Our Previous Domain Has Been © Blocked Again. Please Update Your Projects And Use This Permanent JSON URL: https://json-v10.pages.dev/Data/willow.json",
   "Matches": [
     {
@@ -70,7 +70,7 @@
       "event_name": "India Women tour of South Africa 2026 - 1st T20I - South Africa Women vs India Women",
       "image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a2b0461-d222-4ec5-a89b-a3717efc421f/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "status": "UPCOMING",
-      "time": "Live at 9:30 PM IST",
+      "time": "Live at 9 PM IST",
       "CnpTV": {},
       "drm_key": ""
     },
@@ -181,16 +181,6 @@
       "time": "Thu, Dec 31 1:45 PM IST",
       "CnpTV": {},
       "drm_key": ""
-    },
-    {
-      "id": "amzn1.dv.gti.a727b574-daff-4f2c-963f-aa68b47e5c27",
-      "event_name": "Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars",
-      "image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a727b574-daff-4f2c-963f-aa68b47e5c27/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "status": "LIVE",
-      "time": "3:15 PM IST",
-      "CnpTV": {},
-      "drm_key": "",
-      "retained_since": "2026-12-26T14:33:10.225Z"
     }
   ]
 }
