@@ -1,5 +1,5 @@
 {
-  "last_updated": "26/12/2026, 7:47:31 am",
+  "last_updated": "26/12/2026, 8:31:46 am",
   "events": [
     {
       "id": 3116,
@@ -60,55 +60,6 @@
           "title": "PTV SPORTS HD",
           "type": "m3u8",
           "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3124,
-      "title": "Friday Night SmackDown",
-      "slug": "smackdown",
-      "cat": "Boxing",
-      "status": "live",
-      "event": {
-        "name": "WWE",
-        "category": "Boxing",
-        "type": "Friday Night SmackDown",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
-        "teamA": "SmackDown",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "teamB": "SmackDown",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "startTimeIST": "2026-12-26 05:30:37 IST",
-        "endTimeIST": "2026-12-26 08:30:40 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WWE LIVE - AQ",
-          "type": "m3u8",
-          "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "CRICFy WWE",
-          "type": "m3u8",
-          "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "api": ""
-        },
-        {
-          "id": 3,
-          "title": "SD SERVER",
-          "type": "m3u8",
-          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
-          "api": ""
-        },
-        {
-          "id": 4,
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
           "api": ""
         }
       ]
@@ -894,6 +845,55 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
+    },
+    {
+      "id": 3124,
+      "title": "Friday Night SmackDown",
+      "slug": "smackdown",
+      "cat": "Boxing",
+      "status": "ended",
+      "event": {
+        "name": "WWE",
+        "category": "Boxing",
+        "type": "Friday Night SmackDown",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "teamA": "SmackDown",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "teamB": "SmackDown",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "startTimeIST": "2026-12-26 05:30:37 IST",
+        "endTimeIST": "2026-12-26 08:30:40 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "WWE LIVE - AQ",
+          "type": "m3u8",
+          "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "CRICFy WWE",
+          "type": "m3u8",
+          "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
+          "api": ""
+        }
+      ]
     }
   ]
 }
