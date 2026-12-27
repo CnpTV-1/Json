@@ -1,12 +1,12 @@
 {
-  "last_updated": "28/12/2026, 12:53:13 am",
+  "last_updated": "28/12/2026, 2:51:27 am",
   "events": [
     {
       "id": 3312,
       "title": "Crystal Palace vs Arsenal",
       "slug": "Crystal-Palace-vs-Arsenal",
       "cat": "Football",
-      "status": "live",
+      "status": "ended",
       "event": {
         "name": "Football",
         "category": "Football",
