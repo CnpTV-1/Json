@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 11:00:05 pm",
+  "last_updated": "27/12/2026, 11:10:23 pm",
   "events": [
     {
       "id": 3125,
@@ -257,15 +257,7 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3328,
@@ -285,15 +277,7 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3329,
@@ -313,15 +297,7 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3330,
