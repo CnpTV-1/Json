@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 11:26:00 pm",
+  "last_updated": "27/12/2026, 11:27:48 pm",
   "events": [
     {
       "id": 3313,
@@ -117,7 +117,15 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "NFL GAMEPASS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd",
+          "api": "14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a"
+        }
+      ]
     },
     {
       "id": 3326,
@@ -185,7 +193,15 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "NFL GAMEPASS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd",
+          "api": "e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b"
+        }
+      ]
     },
     {
       "id": 3329,
