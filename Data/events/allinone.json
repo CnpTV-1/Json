@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 11:36:07 pm",
+  "last_updated": "27/12/2026, 11:46:26 pm",
   "events": [
     {
       "id": 3311,
@@ -106,6 +106,13 @@
       "streams": [
         {
           "id": 1,
+          "title": "NFL GAMEPASS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd",
+          "api": "798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec"
+        },
+        {
+          "id": 2,
           "title": "TSN SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
@@ -218,6 +225,13 @@
       "streams": [
         {
           "id": 1,
+          "title": "NFL GAMEPASS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd",
+          "api": "e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb"
+        },
+        {
+          "id": 2,
           "title": "NOVA SPORTS - AQ",
           "type": "mpd",
           "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
