@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 7:32:58 pm",
+  "last_updated": "27/12/2026, 8:54:39 pm",
   "events": [
     {
       "id": 3224,
@@ -108,7 +108,7 @@
           "id": 5,
           "title": "HOTSTAR HIN - IN",
           "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
+          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
           "api": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
         },
         {
@@ -182,26 +182,6 @@
           "api": ""
         }
       ]
-    },
-    {
-      "id": 3314,
-      "title": "Afghanistan Premier League",
-      "slug": "apl-afghanistan-premier-league",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Afghanistan Premier League",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamA": "APL",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "teamB": "APL",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
-        "startTimeIST": "2026-12-27 21:00:33 IST",
-        "endTimeIST": "2026-12-28 01:30:57 IST"
-      },
-      "streams": []
     },
     {
       "id": 3313,
@@ -673,6 +653,26 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
         "startTimeIST": "2027-01-02 05:30:14 IST",
         "endTimeIST": "2027-01-02 08:30:19 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3314,
+      "title": "Afghanistan Premier League",
+      "slug": "apl-afghanistan-premier-league",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Afghanistan Premier League",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "teamA": "APL",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "teamB": "APL",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+        "startTimeIST": "2027-01-07 21:00:58 IST",
+        "endTimeIST": "2027-01-08 01:30:04 IST"
       },
       "streams": []
     },
