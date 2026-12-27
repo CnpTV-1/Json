@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 11:27:48 pm",
+  "last_updated": "27/12/2026, 11:31:00 pm",
   "events": [
     {
       "id": 3313,
@@ -104,7 +104,7 @@
       "title": "Atlanta Falcons vs Tampa Bay Buccaneers",
       "slug": "Atlanta-Falcons-vs-Tampa-Bay-Buccaneers",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -132,7 +132,7 @@
       "title": "Baltimore Ravens vs Cleveland Browns",
       "slug": "Baltimore-Ravens-vs-Cleveland-Browns",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -160,7 +160,7 @@
       "title": "Miami Dolphins vs Los Angeles Chargers",
       "slug": "Miami-Dolphins-vs-Los-Angeles-Chargers",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -173,14 +173,22 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "NFL GAMEPASS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd",
+          "api": "f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2"
+        }
+      ]
     },
     {
       "id": 3328,
       "title": "New Orleans Saints vs Arizona Cardinals",
       "slug": "New-Orleans-Saints-vs-Arizona-Cardinals",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -208,7 +216,7 @@
       "title": "New York Jets vs New England Patriots",
       "slug": "New-York-Jets-vs-New-England-Patriots",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -221,14 +229,22 @@
         "startTimeIST": "2026-12-27 23:30:00 IST",
         "endTimeIST": "2026-12-28 02:30:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "NFL GAMEPASS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k6vkvkrlcj/out/v1/874b37b03c734d2ab674f14d9d613cbd/cenc.mpd",
+          "api": "3d8187b5fe7f1a864c94c7eb05c3cb1c:90232bf60ac487361e0ac66dc0361728"
+        }
+      ]
     },
     {
       "id": 3330,
       "title": "Pittsburgh Steelers vs Carolina Panthers",
       "slug": "Pittsburgh-Steelers-vs-Carolina-Panthers",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
