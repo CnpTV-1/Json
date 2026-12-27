@@ -1,48 +1,6 @@
 {
-  "last_updated": "27/12/2026, 11:31:00 pm",
+  "last_updated": "27/12/2026, 11:36:07 pm",
   "events": [
-    {
-      "id": 3313,
-      "title": "Al-Nassr vs Al Wasl",
-      "slug": "Al-Nassr-vs-Al-Wasl",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "AFC Champions League Elite",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",
-        "teamA": "Al-Nassr",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-        "teamB": "Al Wasl",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47674/image",
-        "startTimeIST": "2026-12-27 21:30:00 IST",
-        "endTimeIST": "2026-12-27 23:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "AFC TV - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/b76mmnb1hm/out/v1/5f400128218c4a179c2cf42df298d713/cenc.mpd",
-          "api": "ae7e23b73174d7390818035b78213033:d7d71cd734c0e9ac60a77f30950ced5c"
-        },
-        {
-          "id": 2,
-          "title": "SPORTDIGITAL+ 1 - AQ",
-          "type": "m3u8",
-          "link": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
-          "api": ""
-        },
-        {
-          "id": 3,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8?",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3311,
       "title": "Manchester United vs Nottingham Forest",
