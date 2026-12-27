@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 6:28:48 am",
+  "last_updated": "27/12/2026, 9:21:15 am",
   "events": [
     {
       "id": 3116,
@@ -278,6 +278,26 @@
           "api": ""
         }
       ]
+    },
+    {
+      "id": 3324,
+      "title": "South Africa Women vs India Women",
+      "slug": "South-Africa-Women-vs-India-Women",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "One Day International, Women",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+        "teamA": "South Africa Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
+        "teamB": "India Women",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
+        "startTimeIST": "2026-12-29 21:30:43 IST",
+        "endTimeIST": "2026-12-30 01:30:48 IST"
+      },
+      "streams": []
     }
   ]
 }
