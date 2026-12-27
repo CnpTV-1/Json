@@ -1,5 +1,5 @@
 {
-  "last_updated": "27/12/2026, 1:45:22 pm",
+  "last_updated": "27/12/2026, 1:55:38 pm",
   "events": [
     {
       "id": 3224,
@@ -92,37 +92,30 @@
         },
         {
           "id": 3,
-          "title": "SKY CRICKET - AQ",
-          "type": "m3u8",
-          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "api": ""
-        },
-        {
-          "id": 4,
           "title": "TEN SPORTS HD",
           "type": "m3u8",
           "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "api": ""
         },
         {
-          "id": 5,
+          "id": 4,
           "title": "PTV SPORTS HD",
           "type": "m3u8",
           "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "api": ""
         },
         {
-          "id": 6,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 7,
+          "id": 5,
           "title": "EUROSPORT HD",
           "type": "m3u8",
           "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "api": ""
+        },
+        {
+          "id": 6,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "api": ""
         }
       ]
