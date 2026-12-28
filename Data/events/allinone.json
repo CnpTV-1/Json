@@ -1,5 +1,5 @@
 {
-  "last_updated": "28/12/2026, 5:55:11 am",
+  "last_updated": "28/12/2026, 6:05:24 am",
   "events": [
     {
       "id": 3116,
@@ -349,34 +349,6 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
-    },
-    {
-      "id": 3331,
-      "title": "Las Vegas Raiders vs Tennessee Titans",
-      "slug": "Las-Vegas-Raiders-vs-Tennessee-Titans",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Las Vegas Raiders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "teamB": "Tennessee Titans",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "startTimeIST": "2026-12-28 02:35:00 IST",
-        "endTimeIST": "2026-12-28 05:35:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        }
-      ]
     },
     {
       "id": 3332,
