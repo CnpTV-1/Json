@@ -1,62 +1,6 @@
 {
-  "last_updated": "28/12/2026, 8:34:49 pm",
+  "last_updated": "28/12/2026, 9:31:30 pm",
   "events": [
-    {
-      "id": 3224,
-      "title": "South Africa vs England",
-      "slug": "South-Africa-vs-England",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Basil D'Oliveira Trophy",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
-        "teamA": "South Africa",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-        "teamB": "England",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-        "startTimeIST": "2026-12-28 13:30:16 IST",
-        "endTimeIST": "2026-12-28 21:30:20 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd",
-          "api": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd",
-          "api": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c"
-        },
-        {
-          "id": 3,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "id": 4,
-          "title": "A SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3320,
       "title": "D3 T20 Trophy",
@@ -124,6 +68,27 @@
           "type": "mpd",
           "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd",
           "api": "cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488"
+        },
+        {
+          "id": 3,
+          "title": "beIN ENGLISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "id": 4,
+          "title": "beIN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "id": 5,
+          "title": "beIN SPANISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
         }
       ]
     },
@@ -809,6 +774,62 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
+    },
+    {
+      "id": 3224,
+      "title": "South Africa vs England",
+      "slug": "South-Africa-vs-England",
+      "cat": "Cricket",
+      "status": "ended",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Basil D'Oliveira Trophy",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18699/image/dark",
+        "teamA": "South Africa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamB": "England",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+        "startTimeIST": "2026-12-28 13:30:16 IST",
+        "endTimeIST": "2026-12-28 21:30:20 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd",
+          "api": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd",
+          "api": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c"
+        },
+        {
+          "id": 3,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "id": 4,
+          "title": "A SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "api": ""
+        }
+      ]
     }
   ]
 }
