@@ -1,5 +1,5 @@
 {
-  "last_updated": "28/12/2026, 5:19:37 pm",
+  "last_updated": "28/12/2026, 5:33:57 pm",
   "events": [
     {
       "id": 3224,
@@ -62,7 +62,7 @@
       "title": "D3 T20 Trophy",
       "slug": "d3-t20-trophy",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
