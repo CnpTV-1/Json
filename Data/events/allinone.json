@@ -1,5 +1,5 @@
 {
-  "last_updated": "28/12/2026, 6:20:43 am",
+  "last_updated": "28/12/2026, 6:25:50 am",
   "events": [
     {
       "id": 3116,
@@ -362,26 +362,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/470057/image",
         "startTimeIST": "2027-01-17 03:30:15 IST",
         "endTimeIST": "2027-01-17 11:25:22 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3332,
-      "title": "Kansas City Chiefs vs San Francisco 49ers",
-      "slug": "Kansas-City-Chiefs-vs-San-Francisco-49ers",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Kansas City Chiefs",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
-        "teamB": "San Francisco 49ers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
-        "startTimeIST": "2026-12-28 02:55:00 IST",
-        "endTimeIST": "2026-12-28 05:55:00 IST"
       },
       "streams": []
     }
