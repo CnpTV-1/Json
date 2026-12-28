@@ -1,12 +1,12 @@
 {
-  "last_updated": "28/12/2026, 11:40:46 pm",
+  "last_updated": "29/12/2026, 5:01:01 am",
   "events": [
     {
       "id": 3116,
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -82,7 +82,22 @@
         "startTimeIST": "2026-12-29 05:30:16 IST",
         "endTimeIST": "2026-12-29 08:30:20 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "CRICFy HD",
+          "type": "m3u8",
+          "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3362,
