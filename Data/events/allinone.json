@@ -1,5 +1,5 @@
 {
-  "last_updated": "28/12/2026, 12:00:55 pm",
+  "last_updated": "28/12/2026, 12:06:22 pm",
   "events": [
     {
       "id": 3116,
@@ -117,43 +117,7 @@
         "startTimeIST": "2026-12-28 13:30:16 IST",
         "endTimeIST": "2026-12-28 21:30:20 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "api": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd",
-          "api": "8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7"
-        },
-        {
-          "id": 3,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
-        },
-        {
-          "id": 4,
-          "title": "A SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3335,
@@ -176,7 +140,7 @@
       "streams": []
     },
     {
-      "id": 3127,
+      "id": 3361,
       "title": "Monday Night RAW",
       "slug": "wwe-raw",
       "cat": "Boxing",
@@ -193,25 +157,10 @@
         "startTimeIST": "2026-12-29 05:30:16 IST",
         "endTimeIST": "2026-12-29 08:30:20 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "CRICFy HD",
-          "type": "m3u8",
-          "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
-      "id": 3334,
+      "id": 3362,
       "title": "Detroit Lions vs New York Giants",
       "slug": "Detroit-Lions-vs-New-York-Giants",
       "cat": "American football",
@@ -751,7 +700,7 @@
       "streams": []
     },
     {
-      "id": 3321,
+      "id": 3363,
       "title": "Friday Night SmackDown",
       "slug": "smackdown",
       "cat": "Boxing",
@@ -791,7 +740,7 @@
       "streams": []
     },
     {
-      "id": 3128,
+      "id": 3364,
       "title": "Yair Rodriguez vs Steve Garcia",
       "slug": "Yair-Rodriguez-vs-Steve-Garcia",
       "cat": "Boxing",
