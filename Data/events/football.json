@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/12/2026, 2:38:40 am",
+  "last_updated": "30/12/2026, 3:05:29 am",
   "events": [
     {
       "id": 3339,
@@ -684,26 +684,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
         "startTimeIST": "2026-12-31 01:45:00 IST",
         "endTimeIST": "2026-12-31 04:05:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3338,
-      "title": "Casa Pia vs Famalicão",
-      "slug": "Casa-Pia-vs-Famalicão",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Liga Portugal Betclic",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "teamA": "Casa Pia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/36365/image",
-        "teamB": "Famalicão",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "startTimeIST": "2026-12-30 00:15:00 IST",
-        "endTimeIST": "2026-12-30 02:35:00 IST"
       },
       "streams": []
     }
