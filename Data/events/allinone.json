@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/12/2026, 12:44:27 pm",
+  "last_updated": "29/12/2026, 1:06:03 pm",
   "events": [
     {
       "id": 3320,
@@ -672,6 +672,26 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
         "startTimeIST": "2026-12-31 01:45:00 IST",
         "endTimeIST": "2026-12-31 04:05:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3366,
+      "title": "Cincinnati Bengals vs Baltimore Ravens",
+      "slug": "Cincinnati-Bengals-vs-Baltimore-Ravens",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Cincinnati Bengals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "teamB": "Baltimore Ravens",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "startTimeIST": "2027-01-01 06:45:00 IST",
+        "endTimeIST": "2027-01-01 09:45:00 IST"
       },
       "streams": []
     },
