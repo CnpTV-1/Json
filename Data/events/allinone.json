@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/12/2026, 1:21:30 am",
+  "last_updated": "30/12/2026, 1:23:25 am",
   "events": [
     {
       "id": 3324,
@@ -333,7 +333,15 @@
         "startTimeIST": "2026-12-30 01:15:00 IST",
         "endTimeIST": "2026-12-30 03:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://live.vivo155.com/live/sd-1-4563784.m3u8?txSecret=edeafd6d7b74345c9b96dce8a2a8d00c&txTime=6B3421D9",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3346,
@@ -437,7 +445,15 @@
         "startTimeIST": "2026-12-30 01:15:00 IST",
         "endTimeIST": "2026-12-30 03:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://live.vivo155.com/live/sd-1-4563788.m3u8?txSecret=48658d9da32924d300534d97ab33b79d&txTime=6B342268",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3350,
