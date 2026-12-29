@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/12/2026, 5:01:01 am",
+  "last_updated": "29/12/2026, 5:31:53 am",
   "events": [
     {
       "id": 3116,
@@ -69,7 +69,7 @@
       "title": "Monday Night RAW",
       "slug": "wwe-raw",
       "cat": "Boxing",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "WWE",
         "category": "Boxing",
