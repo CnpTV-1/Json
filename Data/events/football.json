@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/12/2026, 12:55:32 am",
+  "last_updated": "30/12/2026, 1:00:41 am",
   "events": [
     {
       "id": 3337,
@@ -68,7 +68,7 @@
       "title": "Hull City vs Leeds United",
       "slug": "Hull-City-vs-Leeds-United",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -96,7 +96,7 @@
       "title": "Tottenham Hotspur vs Brighton & Hove Albion",
       "slug": "Tottenham-Hotspur-vs-Brighton-&-Hove-Albion",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
