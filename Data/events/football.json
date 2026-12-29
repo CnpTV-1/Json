@@ -1,48 +1,6 @@
 {
-  "last_updated": "30/12/2026, 1:31:47 am",
+  "last_updated": "30/12/2026, 1:33:39 am",
   "events": [
-    {
-      "id": 3337,
-      "title": "Wrexham vs Blackburn Rovers",
-      "slug": "Wrexham-vs-Blackburn-Rovers",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Championship",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "teamA": "Wrexham",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/64/image",
-        "teamB": "Blackburn Rovers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/46/image",
-        "startTimeIST": "2026-12-29 23:30:00 IST",
-        "endTimeIST": "2026-12-30 01:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "DAZN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd",
-          "api": "659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8"
-        },
-        {
-          "id": 2,
-          "title": "PARAMOUNT+ - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd",
-          "api": "3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c"
-        },
-        {
-          "id": 3,
-          "title": "beIN ENGLISH - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        }
-      ]
-    },
     {
       "id": 3338,
       "title": "Casa Pia vs Famalicão",
