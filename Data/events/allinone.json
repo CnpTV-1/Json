@@ -1,41 +1,6 @@
 {
-  "last_updated": "29/12/2026, 9:34:03 pm",
+  "last_updated": "29/12/2026, 9:45:37 pm",
   "events": [
-    {
-      "id": 3320,
-      "title": "D3 T20 Trophy",
-      "slug": "d3-t20-trophy",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "D3 T20 Trophy",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamA": "D3 T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamB": "D3 T20",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "startTimeIST": "2026-12-29 17:30:04 IST",
-        "endTimeIST": "2026-12-29 22:00:11 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "T SPORTS HD",
-          "type": "m3u8",
-          "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "T SPORTS - LQ",
-          "type": "m3u8",
-          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3324,
       "title": "South Africa Women vs India Women",
@@ -514,6 +479,41 @@
         "endTimeIST": "2026-12-30 17:45:00 IST"
       },
       "streams": []
+    },
+    {
+      "id": 3320,
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2026-12-30 17:30:08 IST",
+        "endTimeIST": "2026-12-30 22:00:11 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "T SPORTS HD",
+          "type": "m3u8",
+          "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "T SPORTS - LQ",
+          "type": "m3u8",
+          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3354,
