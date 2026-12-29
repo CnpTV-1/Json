@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/12/2026, 8:32:08 am",
+  "last_updated": "29/12/2026, 9:00:36 am",
   "events": [
     {
       "id": 3116,
@@ -790,41 +790,6 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
-    },
-    {
-      "id": 3361,
-      "title": "Monday Night RAW",
-      "slug": "wwe-raw",
-      "cat": "Boxing",
-      "status": "ended",
-      "event": {
-        "name": "WWE",
-        "category": "Boxing",
-        "type": "Monday Night RAW",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
-        "teamA": "WWE RAW",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
-        "teamB": "WWE RAW",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
-        "startTimeIST": "2026-12-29 05:30:16 IST",
-        "endTimeIST": "2026-12-29 08:30:20 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "CRICFy HD",
-          "type": "m3u8",
-          "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
-          "api": ""
-        }
-      ]
     }
   ]
 }
