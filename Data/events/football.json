@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/12/2026, 12:45:07 am",
+  "last_updated": "30/12/2026, 12:55:32 am",
   "events": [
     {
       "id": 3337,
@@ -81,7 +81,15 @@
         "startTimeIST": "2026-12-30 01:00:00 IST",
         "endTimeIST": "2026-12-30 03:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1btnyyt1sh/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+          "api": "fe0866fb28eda8c1061d549ed39ae0c9:2e1d9ace10bb55055a74f8fd4c2fb6b7"
+        }
+      ]
     },
     {
       "id": 3340,
@@ -104,6 +112,13 @@
       "streams": [
         {
           "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+        },
+        {
+          "id": 2,
           "title": "SKY SPORT MIX - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
