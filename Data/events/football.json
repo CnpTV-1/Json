@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/12/2026, 11:00:38 pm",
+  "last_updated": "29/12/2026, 11:28:26 pm",
   "events": [
     {
       "id": 3337,
@@ -22,6 +22,20 @@
       "streams": [
         {
           "id": 1,
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd",
+          "api": "659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8"
+        },
+        {
+          "id": 2,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd",
+          "api": "3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c"
+        },
+        {
+          "id": 3,
           "title": "beIN ENGLISH - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
