@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/12/2026, 1:05:52 am",
+  "last_updated": "30/12/2026, 1:16:14 am",
   "events": [
     {
       "id": 3324,
@@ -168,17 +168,31 @@
       "streams": [
         {
           "id": 1,
+          "title": "PEACOCK - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sakrnmxfws/out/v1/cbb68acc9f204b1985e23c377222f6ca/cenc.mpd",
+          "api": "a3fa8b66d7841394e5ecf04fab482888:70c78f1dfb584ec879be46a0865ab6f2"
+        },
+        {
+          "id": 2,
           "title": "FUBO SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
           "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
         },
         {
-          "id": 2,
+          "id": 3,
           "title": "SKY SPORT MIX - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
           "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "id": 4,
+          "title": "CRICFy HD",
+          "type": "m3u8",
+          "link": "https://live.vivo155.com/live/hd-en-1-4558751.m3u8?txSecret=1026247ae35264c3992fef80fd5e8cb5&txTime=6B341EBF",
+          "api": ""
         }
       ]
     },
@@ -187,7 +201,7 @@
       "title": "Bristol City vs Stoke City",
       "slug": "Bristol-City-vs-Stoke-City",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -200,22 +214,14 @@
         "startTimeIST": "2026-12-30 01:15:00 IST",
         "endTimeIST": "2026-12-30 03:35:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3342,
       "title": "Burnley vs Lincoln City",
       "slug": "Burnley-vs-Lincoln-City",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -231,10 +237,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nmojxnxn6r/out/v1/dcdd39124c7f4ec9ada4a8a4ffe6e53d/cenc.mpd",
+          "api": "d2a9398e7d28ef7b98f43ae92f191f5c:f729920101e1a86162fc6730d26e49a5"
         }
       ]
     },
@@ -243,7 +249,7 @@
       "title": "Derby County vs Sheffield United",
       "slug": "Derby-County-vs-Sheffield-United",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -278,7 +284,7 @@
       "title": "Middlesbrough vs Bolton Wanderers",
       "slug": "Middlesbrough-vs-Bolton-Wanderers",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -294,10 +300,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/su0pvkkjaj/out/v1/908e88fddc344138ace2f27696592da0/cenc.mpd",
+          "api": "1675f3ad5648bc97409ad80cb49788d6:a1a41d8e51a7cac0e8e24fe4003a3c18"
         }
       ]
     },
@@ -306,7 +312,7 @@
       "title": "Millwall vs Portsmouth",
       "slug": "Millwall-vs-Portsmouth",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -319,22 +325,14 @@
         "startTimeIST": "2026-12-30 01:15:00 IST",
         "endTimeIST": "2026-12-30 03:35:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3346,
       "title": "Norwich City vs Charlton Athletic",
       "slug": "Norwich-City-vs-Charlton-Athletic",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -347,22 +345,14 @@
         "startTimeIST": "2026-12-30 01:15:00 IST",
         "endTimeIST": "2026-12-30 03:35:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3347,
       "title": "Swansea City vs Queens Park Rangers",
       "slug": "Swansea-City-vs-Queens-Park-Rangers",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -378,10 +368,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aldq5auxqb/out/v1/cba7347d5e964a508003818c495f1cf5/cenc.mpd",
+          "api": "bfe2d9d716d12e5cc6ab95ea25f30987:27e76184a618ce6dee8a37f457ca7a37"
         }
       ]
     },
@@ -390,7 +380,7 @@
       "title": "Watford vs Wolverhampton",
       "slug": "Watford-vs-Wolverhampton",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -406,10 +396,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/en3z3pqje1/out/v1/e3e6ad0bcd814e4dba9a22612f5ec19e/cenc.mpd",
+          "api": "d65fb7f38e1edcb22ca846451cdf00d9:9e923c3fefb172643d1adc64bc9a88e1"
         }
       ]
     },
@@ -418,7 +408,7 @@
       "title": "West Bromwich Albion vs Preston North End",
       "slug": "West-Bromwich-Albion-vs-Preston-North-End",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -431,15 +421,7 @@
         "startTimeIST": "2026-12-30 01:15:00 IST",
         "endTimeIST": "2026-12-30 03:35:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3350,
