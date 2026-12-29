@@ -1,5 +1,5 @@
 {
-  "last_updated": "29/12/2026, 9:46:20 am",
+  "last_updated": "29/12/2026, 10:02:15 am",
   "events": [
     {
       "id": 3116,
@@ -692,6 +692,26 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
         "startTimeIST": "2027-01-02 05:30:14 IST",
         "endTimeIST": "2027-01-02 08:30:19 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3365,
+      "title": "Monday Night RAW",
+      "slug": "wwe-raw",
+      "cat": "Boxing",
+      "status": "upcoming",
+      "event": {
+        "name": "WWE",
+        "category": "Boxing",
+        "type": "Monday Night RAW",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "teamA": "WWE RAW",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+        "teamB": "WWE RAW",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+        "startTimeIST": "2027-01-05 05:30:34 IST",
+        "endTimeIST": "2027-01-05 08:30:38 IST"
       },
       "streams": []
     },
