@@ -1,5 +1,5 @@
 {
-  "last_updated": "31/12/2026, 1:12:19 am",
+  "last_updated": "31/12/2026, 1:17:30 am",
   "events": [
     {
       "id": 3354,
@@ -173,7 +173,15 @@
         "startTimeIST": "2026-12-31 01:45:00 IST",
         "endTimeIST": "2026-12-31 04:05:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
+        }
+      ]
     },
     {
       "id": 3360,
