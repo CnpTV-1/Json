@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/12/2026, 1:45:33 pm",
+  "last_updated": "30/12/2026, 1:55:53 pm",
   "events": [
     {
       "id": 3367,
@@ -59,7 +59,7 @@
           "id": 6,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "api": ""
         }
       ]
