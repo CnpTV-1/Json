@@ -1,5 +1,5 @@
 {
-  "last_updated": "31/12/2026, 9:00:25 pm",
+  "last_updated": "31/12/2026, 9:23:33 pm",
   "events": [
     {
       "id": 3320,
@@ -1193,26 +1193,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/470057/image",
         "startTimeIST": "2027-01-17 03:30:15 IST",
         "endTimeIST": "2027-01-17 11:25:22 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3371,
-      "title": "Al-Ettifaq vs Al-Fayha",
-      "slug": "Al-Ettifaq-vs-Al-Fayha",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Ettifaq",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-        "teamB": "Al-Fayha",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-        "startTimeIST": "2026-12-31 18:40:00 IST",
-        "endTimeIST": "2026-12-31 21:00:00 IST"
       },
       "streams": []
     }
