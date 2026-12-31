@@ -1,34 +1,6 @@
 {
-  "last_updated": "31/12/2026, 10:30:38 pm",
+  "last_updated": "31/12/2026, 11:01:34 pm",
   "events": [
-    {
-      "id": 3372,
-      "title": "Al-Kholood vs Al-Hazem",
-      "slug": "Al-Kholood-vs-Al-Hazem",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Kholood",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-        "teamB": "Al-Hazem",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-        "startTimeIST": "2026-12-31 20:40:00 IST",
-        "endTimeIST": "2026-12-31 23:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3373,
       "title": "Al-Ittihad vs Al-Taawoun",
@@ -903,6 +875,34 @@
         "endTimeIST": "2027-01-03 04:20:00 IST"
       },
       "streams": []
+    },
+    {
+      "id": 3372,
+      "title": "Al-Kholood vs Al-Hazem",
+      "slug": "Al-Kholood-vs-Al-Hazem",
+      "cat": "Football",
+      "status": "ended",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Al-Kholood",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+        "teamB": "Al-Hazem",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
+        "startTimeIST": "2026-12-31 20:40:00 IST",
+        "endTimeIST": "2026-12-31 23:00:00 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?",
+          "api": ""
+        }
+      ]
     }
   ]
 }
