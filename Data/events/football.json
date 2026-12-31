@@ -1,5 +1,5 @@
 {
-  "last_updated": "31/12/2026, 6:10:49 pm",
+  "last_updated": "31/12/2026, 6:26:14 pm",
   "events": [
     {
       "id": 3371,
@@ -19,15 +19,7 @@
         "startTimeIST": "2026-12-31 18:40:00 IST",
         "endTimeIST": "2026-12-31 21:00:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3372,

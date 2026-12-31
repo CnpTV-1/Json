@@ -1,5 +1,5 @@
 {
-  "last_updated": "31/12/2026, 6:15:56 pm",
+  "last_updated": "31/12/2026, 6:26:14 pm",
   "events": [
     {
       "id": 3320,
@@ -16,19 +16,12 @@
         "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "teamB": "D3 T20",
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "startTimeIST": "2026-12-31 12:00:30 IST",
+        "startTimeIST": "2026-12-31 17:30:51 IST",
         "endTimeIST": "2026-12-31 22:00:33 IST"
       },
       "streams": [
         {
           "id": 1,
-          "title": "T SPORTS HD",
-          "type": "m3u8",
-          "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
           "title": "T SPORTS - LQ",
           "type": "m3u8",
           "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
@@ -54,15 +47,7 @@
         "startTimeIST": "2026-12-31 18:40:00 IST",
         "endTimeIST": "2026-12-31 21:00:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3372,
