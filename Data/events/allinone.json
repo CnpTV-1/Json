@@ -1,5 +1,5 @@
 {
-  "last_updated": "31/12/2026, 11:01:34 pm",
+  "last_updated": "31/12/2026, 11:13:58 pm",
   "events": [
     {
       "id": 3373,
@@ -73,6 +73,26 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
         "startTimeIST": "2027-01-01 10:30:00 IST",
         "endTimeIST": "2027-01-01 14:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3417,
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2027-01-01 13:15:38 IST",
+        "endTimeIST": "2027-01-01 22:30:46 IST"
       },
       "streams": []
     },
