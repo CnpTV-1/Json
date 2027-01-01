@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 9:31:47 pm",
+  "last_updated": "1/1/2027, 9:52:44 pm",
   "events": [
     {
       "id": 3417,
@@ -26,34 +26,6 @@
           "type": "m3u8",
           "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
           "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3389,
-      "title": "Neom SC vs Al-Ahli",
-      "slug": "Neom-SC-vs-Al-Ahli",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Neom SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-        "teamB": "Al-Ahli",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "startTimeIST": "2027-01-01 19:30:00 IST",
-        "endTimeIST": "2027-01-01 21:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "SportDigital FussBall",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
         }
       ]
     },
@@ -325,20 +297,27 @@
       "streams": [
         {
           "id": 1,
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rzuhtntmdc/out/v1/27703b768d1b412e8cf056bf215682dd/cenc.mpd",
+          "api": "e7975ba65e4793daf36adf7352eef83a:388d523c8278deb83553fc97ee38265c"
+        },
+        {
+          "id": 2,
           "title": "FOX SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
           "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
         },
         {
-          "id": 2,
+          "id": 3,
           "title": "FOX DEPORTES - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
           "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
         },
         {
-          "id": 3,
+          "id": 4,
           "title": "SportDigital FussBall",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
@@ -1204,6 +1183,34 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
+    },
+    {
+      "id": 3389,
+      "title": "Neom SC vs Al-Ahli",
+      "slug": "Neom-SC-vs-Al-Ahli",
+      "cat": "Football",
+      "status": "ended",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Pro League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+        "teamA": "Neom SC",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
+        "teamB": "Al-Ahli",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "startTimeIST": "2027-01-01 19:30:00 IST",
+        "endTimeIST": "2027-01-01 21:50:00 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "SportDigital FussBall",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ]
     }
   ]
 }
