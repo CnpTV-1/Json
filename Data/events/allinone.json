@@ -1,12 +1,12 @@
 {
-  "last_updated": "1/1/2027, 6:15:55 am",
+  "last_updated": "1/1/2027, 6:45:42 am",
   "events": [
     {
       "id": 3366,
       "title": "Cincinnati Bengals vs Baltimore Ravens",
       "slug": "Cincinnati-Bengals-vs-Baltimore-Ravens",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
