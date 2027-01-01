@@ -1,5 +1,5 @@
 {
-  "last_updated": "2/1/2027, 4:20:04 am",
+  "last_updated": "2/1/2027, 5:00:53 am",
   "events": [
     {
       "id": 3363,
@@ -19,7 +19,36 @@
         "startTimeIST": "2027-01-02 05:30:14 IST",
         "endTimeIST": "2027-01-02 08:30:19 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WWE LIVE - AQ",
+          "type": "m3u8",
+          "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "CRICFy WWE",
+          "type": "m3u8",
+          "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3420,
