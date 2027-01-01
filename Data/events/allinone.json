@@ -1,41 +1,6 @@
 {
-  "last_updated": "1/1/2027, 8:01:05 pm",
+  "last_updated": "1/1/2027, 8:03:34 pm",
   "events": [
-    {
-      "id": 3375,
-      "title": "Millwall vs Wolverhampton",
-      "slug": "Millwall-vs-Wolverhampton",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Championship",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-        "teamA": "Millwall",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/25/image",
-        "teamB": "Wolverhampton",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3/image",
-        "startTimeIST": "2027-01-01 18:00:00 IST",
-        "endTimeIST": "2027-01-01 20:20:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "PARAMOUNT+ - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jxueylggri/out/v1/e78b971a4dba4e03a889e21b9ab22031/cenc.mpd",
-          "api": "5fbe6d825359885b0302297857006e83:91810b0e60486e45c2aef429cf4d240b"
-        },
-        {
-          "id": 2,
-          "title": "beIN ENGLISH - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-          "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
-        }
-      ]
-    },
     {
       "id": 3417,
       "title": "D3 T20 Trophy",
