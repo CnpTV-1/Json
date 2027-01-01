@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 5:32:39 pm",
+  "last_updated": "1/1/2027, 5:53:11 pm",
   "events": [
     {
       "id": 3375,
@@ -22,6 +22,13 @@
       "streams": [
         {
           "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jxueylggri/out/v1/e78b971a4dba4e03a889e21b9ab22031/cenc.mpd",
+          "api": "5fbe6d825359885b0302297857006e83:91810b0e60486e45c2aef429cf4d240b"
+        },
+        {
+          "id": 2,
           "title": "beIN ENGLISH - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
@@ -47,7 +54,15 @@
         "startTimeIST": "2027-01-01 18:20:00 IST",
         "endTimeIST": "2027-01-01 20:40:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3389,
