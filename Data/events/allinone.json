@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 10:45:47 am",
+  "last_updated": "1/1/2027, 10:50:55 am",
   "events": [
     {
       "id": 3369,
@@ -961,6 +961,46 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3011/image",
         "startTimeIST": "2027-01-03 02:00:00 IST",
         "endTimeIST": "2027-01-03 04:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3418,
+      "title": "Jacksonville Jaguars vs Washington Commanders",
+      "slug": "Jacksonville-Jaguars-vs-Washington-Commanders",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Jacksonville Jaguars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "teamB": "Washington Commanders",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "startTimeIST": "2027-01-03 03:00:00 IST",
+        "endTimeIST": "2027-01-03 06:00:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3419,
+      "title": "Los Angeles Chargers vs Kansas City Chiefs",
+      "slug": "Los-Angeles-Chargers-vs-Kansas-City-Chiefs",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Los Angeles Chargers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "teamB": "Kansas City Chiefs",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+        "startTimeIST": "2027-01-03 06:30:00 IST",
+        "endTimeIST": "2027-01-03 09:30:00 IST"
       },
       "streams": []
     },
