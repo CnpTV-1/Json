@@ -1,12 +1,12 @@
 {
-  "last_updated": "1/1/2027, 10:15:10 am",
+  "last_updated": "1/1/2027, 10:30:26 am",
   "events": [
     {
       "id": 3369,
       "title": "Melbourne Renegades vs Sydney Sixers",
       "slug": "Melbourne-Renegades-vs-Sydney-Sixers",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
