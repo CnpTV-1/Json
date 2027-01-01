@@ -1,34 +1,6 @@
 {
-  "last_updated": "1/1/2027, 2:09:39 pm",
+  "last_updated": "1/1/2027, 5:33:28 pm",
   "events": [
-    {
-      "id": 3417,
-      "title": "D3 T20 Trophy",
-      "slug": "d3-t20-trophy",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "D3 T20 Trophy",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamA": "D3 T20",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "teamB": "D3 T20",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-        "startTimeIST": "2027-01-01 13:15:38 IST",
-        "endTimeIST": "2027-01-01 22:30:46 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "T SPORTS - LQ",
-          "type": "m3u8",
-          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3370,
       "title": "Brisbane Heat vs Hobart Hurricanes",
@@ -102,6 +74,34 @@
           "title": "TAPMAD - AQ",
           "type": "m3u8",
           "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        }
+      ]
+    },
+    {
+      "id": 3417,
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2027-01-01 18:15:12 IST",
+        "endTimeIST": "2027-01-01 22:30:46 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "T SPORTS - LQ",
+          "type": "m3u8",
+          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
           "api": ""
         }
       ]
