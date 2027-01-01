@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 10:34:09 pm",
+  "last_updated": "1/1/2027, 10:59:41 pm",
   "events": [
     {
       "id": 3420,
@@ -20,6 +20,34 @@
         "endTimeIST": "2027-01-02 17:45:00 IST"
       },
       "streams": []
+    },
+    {
+      "id": 3417,
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2027-01-03 12:00:37 IST",
+        "endTimeIST": "2027-01-03 22:00:45 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "T SPORTS - LQ",
+          "type": "m3u8",
+          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3421,
@@ -201,9 +229,9 @@
       "streams": []
     },
     {
-      "id": 3417,
+      "id": 3422,
       "title": "D3 T20 Trophy",
-      "slug": "d3-t20-trophy",
+      "slug": "Cricket",
       "cat": "Cricket",
       "status": "ended",
       "event": {

@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 10:49:29 pm",
+  "last_updated": "1/1/2027, 10:59:41 pm",
   "events": [
     {
       "id": 3390,
@@ -71,13 +71,20 @@
       "streams": [
         {
           "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f6db8pyvew/out/v1/80e3d72d6f5c4c72bcb4b494500ac2cb/cenc.mpd",
+          "api": "8676cffdf0752fe572c5adb320ee476e:547c5d4d16df8225c1a7d09930ab3e20"
+        },
+        {
+          "id": 2,
           "title": "beIN ENGLISH - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "api": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
         },
         {
-          "id": 2,
+          "id": 3,
           "title": "CBS SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
@@ -706,6 +713,34 @@
       "streams": []
     },
     {
+      "id": 3417,
+      "title": "D3 T20 Trophy",
+      "slug": "d3-t20-trophy",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "D3 T20 Trophy",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamA": "D3 T20",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "teamB": "D3 T20",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+        "startTimeIST": "2027-01-03 12:00:37 IST",
+        "endTimeIST": "2027-01-03 22:00:45 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "T SPORTS - LQ",
+          "type": "m3u8",
+          "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "api": ""
+        }
+      ]
+    },
+    {
       "id": 3421,
       "title": "Sydney Sixers vs Adelaide Strikers",
       "slug": "Sydney-Sixers-vs-Adelaide-Strikers",
@@ -925,9 +960,9 @@
       "streams": []
     },
     {
-      "id": 3417,
+      "id": 3422,
       "title": "D3 T20 Trophy",
-      "slug": "d3-t20-trophy",
+      "slug": "Cricket",
       "cat": "Cricket",
       "status": "ended",
       "event": {
