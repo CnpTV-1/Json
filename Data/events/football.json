@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 8:31:46 pm",
+  "last_updated": "1/1/2027, 8:41:58 pm",
   "events": [
     {
       "id": 3389,
@@ -262,6 +262,13 @@
       "streams": [
         {
           "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd",
+          "api": "fd2e91bc92b95e8711b9ffa2b88c5138:7d9579f83dc2d1b69baf9222e82ed6f0"
+        },
+        {
+          "id": 2,
           "title": "beIN ENGLISH - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
