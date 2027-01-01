@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 10:03:18 pm",
+  "last_updated": "1/1/2027, 10:20:26 pm",
   "events": [
     {
       "id": 3376,
@@ -856,34 +856,6 @@
         "endTimeIST": "2027-01-03 04:20:00 IST"
       },
       "streams": []
-    },
-    {
-      "id": 3389,
-      "title": "Neom SC vs Al-Ahli",
-      "slug": "Neom-SC-vs-Al-Ahli",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Neom SC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/530631/image",
-        "teamB": "Al-Ahli",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34469/image",
-        "startTimeIST": "2027-01-01 19:30:00 IST",
-        "endTimeIST": "2027-01-01 21:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "SportDigital FussBall",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ]
     }
   ]
 }
