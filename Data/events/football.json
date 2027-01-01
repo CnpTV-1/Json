@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/1/2027, 8:03:34 pm",
+  "last_updated": "1/1/2027, 8:13:58 pm",
   "events": [
     {
       "id": 3388,
@@ -67,15 +67,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3377,
@@ -95,15 +87,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3378,
@@ -123,15 +107,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3379,
@@ -151,15 +127,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3380,
@@ -179,15 +147,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3381,
@@ -207,15 +167,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3382,
@@ -235,15 +187,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3383,
@@ -263,15 +207,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3384,
@@ -291,15 +227,7 @@
         "startTimeIST": "2027-01-01 20:30:00 IST",
         "endTimeIST": "2027-01-01 22:50:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3385,
