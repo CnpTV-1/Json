@@ -1,12 +1,12 @@
 {
-  "last_updated": "1/1/2027, 5:53:11 pm",
+  "last_updated": "1/1/2027, 6:03:27 pm",
   "events": [
     {
       "id": 3375,
       "title": "Millwall vs Wolverhampton",
       "slug": "Millwall-vs-Wolverhampton",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -54,15 +54,7 @@
         "startTimeIST": "2027-01-01 18:20:00 IST",
         "endTimeIST": "2027-01-01 20:40:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3389,
