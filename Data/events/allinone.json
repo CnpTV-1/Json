@@ -1,5 +1,5 @@
 {
-  "last_updated": "2/1/2027, 8:31:07 pm",
+  "last_updated": "2/1/2027, 8:41:26 pm",
   "events": [
     {
       "id": 3395,
@@ -113,10 +113,31 @@
       "streams": [
         {
           "id": 1,
+          "title": "PEACOCK - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xqziwhewkt/out/v1/eac4e8d887314281ba148d8bf639177e/cenc.mpd",
+          "api": "f2a3d3c4790ddee71d28ac6e87c40d02:9fe8ba6434ed9fe0f9934f119f5b1379"
+        },
+        {
+          "id": 2,
           "title": "FUBO SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
           "api": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e"
+        },
+        {
+          "id": 3,
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd",
+          "api": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad"
+        },
+        {
+          "id": 4,
+          "title": "CazéTV BR - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+          "api": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4"
         }
       ]
     },
@@ -141,10 +162,24 @@
       "streams": [
         {
           "id": 1,
+          "title": "PEACOCK - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ekoqutyef3/out/v1/1bfef20a9295439895b1d2b183e95a02/cenc.mpd",
+          "api": "fb478828114da2bff3581fdf9a21b6d8:83c5fd747baa26139497850774816ead"
+        },
+        {
+          "id": 2,
           "title": "FUBO SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
           "api": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1"
+        },
+        {
+          "id": 3,
+          "title": "SKY SPORT PL - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1bvd8p4y2q/out/v1/39b9b2e719d7443daca31c6c2947720c/cenc.mpd",
+          "api": "88f6de1b170a7d97d782387dd54866c6:483700e4fbbfe6774d25c6e11180e78b"
         }
       ]
     },
