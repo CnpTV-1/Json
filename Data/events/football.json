@@ -1,5 +1,5 @@
 {
-  "last_updated": "2/1/2027, 8:15:42 pm",
+  "last_updated": "2/1/2027, 8:25:59 pm",
   "events": [
     {
       "id": 3393,
@@ -197,10 +197,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+          "api": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e"
         }
       ]
     },
@@ -225,10 +225,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+          "api": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1"
         }
       ]
     },
@@ -253,10 +253,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+          "api": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490"
         }
       ]
     },
@@ -281,10 +281,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "api": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c"
         }
       ]
     },
@@ -309,10 +309,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+          "api": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877"
         }
       ]
     },
