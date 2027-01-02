@@ -1,5 +1,5 @@
 {
-  "last_updated": "2/1/2027, 7:21:49 pm",
+  "last_updated": "2/1/2027, 7:24:23 pm",
   "events": [
     {
       "id": 3392,
@@ -187,7 +187,29 @@
         "startTimeIST": "2027-01-02 19:30:00 IST",
         "endTimeIST": "2027-01-02 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd",
+          "api": "a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c"
+        },
+        {
+          "id": 2,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "api": "479e7103d0a8629ba0bf1d9d8b3c59f5:066173f713520655ec29cc7fb09958bb"
+        },
+        {
+          "id": 3,
+          "title": "DAZN ITALIA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+          "api": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce"
+        }
+      ]
     },
     {
       "id": 3397,
