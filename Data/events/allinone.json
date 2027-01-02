@@ -1,5 +1,5 @@
 {
-  "last_updated": "2/1/2027, 5:51:53 pm",
+  "last_updated": "2/1/2027, 6:02:10 pm",
   "events": [
     {
       "id": 3391,
@@ -69,7 +69,7 @@
       "title": "Brighton & Hove Albion vs Manchester United",
       "slug": "Brighton-&-Hove-Albion-vs-Manchester-United",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -99,7 +99,7 @@
         },
         {
           "id": 3,
-          "title": "FUBO SPORTS - AQ",
+          "title": "FUBO SPORTS - ALT",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
           "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1"
@@ -113,13 +113,6 @@
         },
         {
           "id": 5,
-          "title": "FOX SPORTS PL - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
-          "api": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297"
-        },
-        {
-          "id": 6,
           "title": "SKY SPORTS EPL",
           "type": "m3u8",
           "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
@@ -145,7 +138,15 @@
         "startTimeIST": "2027-01-02 18:30:00 IST",
         "endTimeIST": "2027-01-02 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "mpd",
+          "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
     },
     {
       "id": 3394,
@@ -165,7 +166,36 @@
         "startTimeIST": "2027-01-02 18:30:00 IST",
         "endTimeIST": "2027-01-02 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "beIN ENGLISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        },
+        {
+          "id": 2,
+          "title": "D SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+        },
+        {
+          "id": 3,
+          "title": "beIN LaLiga - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd",
+          "api": "14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305"
+        },
+        {
+          "id": 4,
+          "title": "ESPN DEPORTES HD",
+          "type": "mpd",
+          "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7"
+        }
+      ]
     },
     {
       "id": 3395,
