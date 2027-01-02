@@ -1,12 +1,12 @@
 {
-  "last_updated": "2/1/2027, 1:15:20 pm",
+  "last_updated": "2/1/2027, 1:45:16 pm",
   "events": [
     {
       "id": 3420,
       "title": "Sydney Thunder vs Perth Scorchers",
       "slug": "Sydney-Thunder-vs-Perth-Scorchers",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
