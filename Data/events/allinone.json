@@ -1,12 +1,12 @@
 {
-  "last_updated": "2/1/2027, 5:00:53 am",
+  "last_updated": "2/1/2027, 5:31:50 am",
   "events": [
     {
       "id": 3363,
       "title": "Friday Night SmackDown",
       "slug": "smackdown",
       "cat": "Boxing",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "WWE",
         "category": "Boxing",
