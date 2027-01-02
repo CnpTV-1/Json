@@ -1,5 +1,5 @@
 {
-  "last_updated": "2/1/2027, 8:41:26 pm",
+  "last_updated": "2/1/2027, 8:46:33 pm",
   "events": [
     {
       "id": 3395,
@@ -272,7 +272,7 @@
       "title": "Girona FC vs CE Sabadell",
       "slug": "Girona-FC-vs-CE-Sabadell",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -300,7 +300,7 @@
       "title": "Levante UD vs Valencia",
       "slug": "Levante-UD-vs-Valencia",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
